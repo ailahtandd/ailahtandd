@@ -2,7 +2,7 @@
 
 I work on small, inspectable systems at the intersection of language, data pipelines, and AI-assisted learning.
 
-My current research interests include natural language processing, machine learning, data engineering, source-grounded learning systems, and computational research methods.
+Research interests: natural language processing, machine learning, data engineering, AI-assisted learning, and computational research.
 
 ## Selected work
 
@@ -17,16 +17,3 @@ A deterministic text-classification and ETL prototype for Portuguese IT incident
 ### [IBGE Population ETL](https://github.com/ailahtandd/data-etl-public)
 
 A compact pipeline that retrieves 2022 population data for four Paraná municipalities from the IBGE SIDRA API, transforms it with pandas, persists it to SQLite, applies a SQL filter, and exports chart and spreadsheet artifacts.
-
-## Areas of interest
-
-- Natural language processing and machine learning
-- Data engineering and reproducible data workflows
-- AI-assisted and source-grounded learning
-- Computational methods for research
-
-## Working principles
-
-- Make assumptions and limitations explicit.
-- Prefer inspectable methods over unsupported claims.
-- Treat prototypes as prototypes and document their current scope.
